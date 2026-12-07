@@ -1,2 +1,7 @@
-# Pokemon-Trainer
-Build your collection of pokemon
+Submitted by: 
+Group Members: Alexander Nimo (animo), 
+App Description: Become the ultimate Pokemon trainer and build your ultimate collection of stored Pokemon.
+YouTube Video Link:
+APIs: Pokemon API (https://pokeapi.co/)
+Contact Email: 
+Deployed App Link: https://pokemon-trainer-yltz.onrender.com/
