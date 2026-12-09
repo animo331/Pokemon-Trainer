@@ -84,3 +84,24 @@ input {
     border-radius: 5px;
     font-size: 16px;
 }
+
+.pokemon-collection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit);
+    gap: 20px;
+}
+
+.pokemon-card {
+    background-color: white;
+    border: 1px solid grey;
+    text-align: center;
+}
+
+.pokemon-card ul {
+    list-style-position: inside;
+}
+
+.pokemon-card li {
+    text-align: center;
+
+}
