@@ -42,9 +42,10 @@ module.exports = function(dbClient, dbName, collName) {
             const apiResponse = await fetch(`https://pokeapi.co/api/v2/pokemon/${searchName}`);
 
             if (!apiResponse.ok) {
-                return response.render("error", { 
-                    message: `Error: The Pokémon "${searchName}" was not found!` 
-                });
+                return response.send(`<script>
+                            alert("This Pokemon does not exist. Please try again!");
+                            window.location.replace("/add");
+                    </script>`);
             }
 
             const apiData = await apiResponse.json();
