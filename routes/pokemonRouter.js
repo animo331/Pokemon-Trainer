@@ -21,6 +21,20 @@ module.exports = function(dbClient, dbName, collName) {
         response.render("add");
     });
 
+    router.get("/collection", async(request, response) => { 
+        try{
+            const database = dbClient.db(dbName);
+            const collection = database.collection(collName);
+
+            const myCollection = await collection.find({}).toArray();
+
+            response.render("collection", {pokemonList:myCollection});
+        }catch(e){
+            console.error(e);
+            response.status(500).send("Databse error");
+        }
+    });
+
     router.post("/processAdd", async (request, response) => { 
         const searchName = request.body.pokemonName.toLowerCase().trim();
 
@@ -53,6 +67,21 @@ module.exports = function(dbClient, dbName, collName) {
             response.status(500).send("Server Error");
         }
     });
+
+    router.post("/removePokemons", async (request, response) => {
+        try{
+            const database = dbClient.db(dbName);
+            const collection = database.collection(collName);
+
+            const filter = {};
+
+            const result = await collection.deleteMany(filter);
+            response.redirect("/collection");
+        }catch (e){
+            console.error(e);
+            response.status(500).send("Error deleting all pokemons");
+        }
+    })
 
     return router;
 };

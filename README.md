@@ -1,5 +1,5 @@
 Submitted by: 
-Group Members: Alexander Nimo (animo), 
+Group Members: Alexander Nimo (animo), Joshua Johnson (jkjosh89)
 App Description: Become the ultimate Pokemon trainer and build your ultimate collection of stored Pokemon.
 YouTube Video Link:
 APIs: Pokemon API (https://pokeapi.co/)

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Collection</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Pokemon Trainer</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/add">Add Pokemon</a>
+            <a href="/collection">My Collection</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Pokemon Collection</h2>
+            <form action="/removePokemons" method="POST">
+                <button type="submit" class="delete-button">
+                    Delete all Pokemons from your collection
+                </button>
+            </form>
+            <% if (pokemonList.length ===0){ %>
+                <p>You have not added any Pokemon to your collection yet!</p>
+                <a href="/add" class="button">Add Pokemon</a>
+            <% } else { %>
+                <div class="pokemon-collection">
+                    <% pokemonList.forEach(pokemon => { %>
+                        <div class="pokemon-card">
+                            <h3><%= pokemon.pokemonName %></h3>
+                            <p>
+                                <strong>Base Experience:</strong>
+                                <%=pokemon.baseExperience %>
+                            </p>
+                            <p>
+                                <strong>Height:</strong>
+                                <%=pokemon.height %>
+                            </p>
+                            <p>
+                                <strong>Weight:</strong>
+                                <%=pokemon.weight %>
+                            </p>
+                            <p>
+                                <strong>Abilities:</strong>
+                                <ul>
+                                    <% pokemon.abilities.forEach(ability => { %>
+                                        <li><%= ability %></li>
+                                        <% }); %>
+                                </ul>
+                            </p>
+
+                        </div>
+                    <%});%>
+                </div>
+                <%}%>
+        </section>
+    </main>
+</body>
+</html>
