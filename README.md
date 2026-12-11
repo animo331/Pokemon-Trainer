@@ -1,6 +1,6 @@
-Submitted by: Efrem Alabo (efremx) 
+Submitted by: Efrem Alabo (ealabo) 
 
-Group Members: Alexander Nimo (animo), Joshua Johnson (jkjosh), and Efrem Alabo (efremx) 
+Group Members: Alexander Nimo (animo), Joshua Johnson (jkjosh), and Efrem Alabo (ealabo) 
 
 App Description: Become the ultimate Pokemon trainer and build your ultimate collection of stored Pokemon. 
 
